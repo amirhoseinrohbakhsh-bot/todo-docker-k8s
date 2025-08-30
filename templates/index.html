@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>TODO List</title>
+</head>
+<body>
+    <h1>My TODO List</h1>
+    <form action="/add" method="post">
+        <input type="text" name="todo" placeholder="Add new task">
+        <button type="submit">Add</button>
+    </form>
+    <ul>
+        {% for item in todos %}
+            <li>{{ item }}</li>
+        {% endfor %}
+    </ul>
+</body>
+</html>
+
